@@ -62,6 +62,10 @@ Example: 
 
 ![](https://lh6.googleusercontent.com/Z9NR7fKb53_lBB3FtgRazORWh43qhUD5LqITL9Cv1P_flSXl8K1xiG5YUv-jth5psENzcL15GBl9Cv_zY5lHyRbeiCjd1DfrORIAsP0JcPQU3YciV8nDX6GjUZVLmBzF9qVNO2IztOASw86b31TE-50)
 
+
+_/export_
+- Export your user data to a .json file for importing into other bots, if you want to migrate to another discord bot.
+
 _/flip_
 
 - Flip a coin.
